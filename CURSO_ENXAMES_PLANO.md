@@ -1646,7 +1646,7 @@ Sistemas multiagentes (swarms) permitem que equipes de IAs especializadas colabo
 # ESTRUTURA DE ARQUIVOS DO CURSO
 
 ```
-enxamesagentes/
+arckhe-enxamesagentes/
 ├── index.html                              ← Pagina principal do curso
 ├── trilhas/
 │   ├── fundamentos.html                    ← Trilha 1 (Emerald)
