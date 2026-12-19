@@ -1,10 +1,10 @@
-[![arckhe-enxamesagentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxamesagentes/)
+[![arckhe-enxamesagentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxamesagentes/guia/)
 
 # arckhe-enxamesagentes — ARCKHÉ AI
 
 Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
-**URL:** https://linnoff88-dev.github.io/arckhe-enxamesagentes/
+**URL:** https://linnoff88-dev.github.io/arckhe-enxamesagentes/guia/
 
 ## Estrutura
 
@@ -14,7 +14,7 @@ Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
 
 ## Navegação
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-enxamesagentes/)
+- [Página publicada](https://linnoff88-dev.github.io/arckhe-enxamesagentes/guia/)
 - [Repositório](https://github.com/linnoff88-dev/arckhe-enxamesagentes)
 
 ---
